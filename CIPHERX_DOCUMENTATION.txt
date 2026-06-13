@@ -1,0 +1,372 @@
+================================================================================
+          CIPHERX - AI-POWERED CYBER INTELLIGENCE COMPREHENSIVE GUIDE
+================================================================================
+Document Version: 1.1.0
+Author: System Operations Operator Guidance
+Security Classification: UNCLASSIFIED // OPERATOR PROTOCOLS INTERNAL
+System Revision: CipherX Guard Live v6.0
+
+This dossier provides exhaustive functional and technical documentation covering 
+the CipherX Secure Threat & Telemetry Console. It details core features, 
+workspace structures, custom API integrations, localized authentication engines, 
+client-side sound architecture, and deployment procedures.
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+1. EXECUTIVE SUMMARY & BRAND IDENTITY
+2. MULTI-USER WORKSPACE & PERSISTENCY ARCHITECTURE
+3. FRONTEND CAPABILITIES & DECK MODULES (FLEET CONSOLE)
+   3.1 Monitored Fleet Asset Deck (Asset Manager)
+   3.2 Tactical SOC Live Logs Stream (Event Stream Terminal)
+   3.3 Active Forensic Audit Inspector (Audit Suite)
+   3.4 CipherX Security AI Incident Adviser (Adviser Chat)
+   3.5 Web Audio Synthesizer (Audio Feedback Engine)
+4. ADVANCED MANUAL SECURITY SCAN TOOLKITS
+   4.1 Email Vulnerability & Breach Inspector (Manual Email Lookups)
+   4.2 Advanced Network Port & Latency Monitor (Manual Network Inspector)
+5. LIVE THREAT FEED & UNDERGROUND DARK WEB INTELLIGENCE MODULES
+   5.1 Global Security Outbreaks Feed (Zero-Days, Ransomware, Patches)
+   5.2 Onion Forums & Underground Listings Dump Scanner (Dark Web Forum Intercepts)
+   5.3 Automated Playbook Generator (Remediation Scripts Engine)
+6. BACKEND INFRASTRUCTURE & EXPRESS REST ENDPOINTS
+   6.1 Core Server Integration Details
+   6.2 API Endpoint Schema Definitions
+7. COMPREHENSIVE THREAT INTELLIGENCE & API REGISTER INTEGRATIONS
+   7.1 Google Gemini Pro SDK Orchestration
+   7.2 Leak-Lookup API Registry Integrations
+   7.3 VirusTotal Dynamic Domain Guard
+8. STEP-BY-STEP WORKSPACE OPERATIONAL INSTRUCTIONS
+   8.1 Initial Operator Enrollment & Registration
+   8.2 Managing Custom Digital Custody Assets in Fleet
+   8.3 Executing Manual Scanning and Port Testing
+   8.4 Monitoring Global Attack Outbreaks and Dark Web Intercepts
+   8.5 Engaging the Adaptive Security Advisor Chat
+9. CONCLUDING DEPLOYMENT VERIFICATION
+
+================================================================================
+1. EXECUTIVE SUMMARY & BRAND IDENTITY
+================================================================================
+CipherX (deployed under the system name SentinelX to ensure absolute cloud 
+container registry compliance) is a high-performance, responsive React & Node.js 
+full-stack cybersecurity console designed for digital sovereign protection. The 
+platform continuously graphs active telemetry metrics, visualizes high-priority 
+threat exposures, monitors packet velocities, and coordinates deep forensic 
+evaluations using real-world registers (such as Leak-Lookup API and VirusTotal) 
+empowered by Google Gemini server-side models.
+
+CipherX departs from traditional, repetitive "AI-slop" static boards by offering
+a beautifully crafted, custom Slate-Theme dark visual viewport utilizing high-
+contrast, eye-safe midnight grays (#0D0F12, #161B22) paired with ambient indigo 
+accents. This system is engineered specifically for active SOC (Security Operations 
+Center) analysts who require responsive telemetry and direct containment guidance.
+
+================================================================================
+2. MULTI-USER WORKSPACE & PERSISTENCY ARCHITECTURE
+================================================================================
+Traditional prototypes suffer from session resets: they load fresh static dummy data 
+every time the browser reloads, erasing custom asset inventories. 
+
+To overcome this, CipherX introduces a secure, zero-knowledge, local operator registry 
+and customized workspace partitioning system:
+
+- **Local Operator Database Registry**: Operating on the client-side browser space, 
+  user login records are structured under standard JSON schemas and safely bound. 
+- **Personalized Database Keys**: All assets, network nodes, and active monitor 
+  points are indexed against a personalized storage identifier unique to each 
+  individual operator's email address (e.g. `cipherx_assets_user@domain.com`).
+- **Dynamic Asset Deserialization**: When an operator logs onto the system, 
+  the console intercepts standard preset states and deserializes the specific assets 
+  and custom nodes previously established by that operator.
+- **Instant Persistence**: Any modification (adding a new server node, updating an 
+  email registry, deleting obsolete assets, recording threat scores) immediately 
+  saves to the browser's high-integrity sandbox storage, ensuring a seamless, 
+  persistent dashboard configuration across browser, system, or tab reloads.
+
+================================================================================
+3. FRONTEND CAPABILITIES & DECK MODULES (FLEET CONSOLE)
+================================================================================
+The user interface is structured in a highly modular, multi-tab layout that splits core 
+responsibilities while retaining optimal speed. Under the primary "🎛️ Continuous Fleet Console" 
+tab, operators interact with five major integrated subsystems:
+
+--------------------------------------------------------------------------------
+3.1 Monitored Fleet Asset Deck (Asset Manager)
+--------------------------------------------------------------------------------
+This dashboard allows operators to track custom sovereign targets. It segregates
+monitored digital assets into four core classes:
+  - **Website Gateway**: Monitored HTTP/HTTPS targets checking SSL/TLS integrity.
+  - **Network Endpoint**: IP addresses and routers graphing packet rates.
+  - **Email Registry**: Individual directories watched for massive data leaks.
+  - **Mobile Identifier (Phone)**: SIM links scanned for carrier hijack vulnerability.
+
+Each asset displays:
+  - **Dynamic Pacemaker Speed**: Simulates moving packet streams in real-time.
+  - **Active Bandwidth Indicator**: Measured in Megabits per second (Mbps).
+  - **Calculated Threat Vulnerability Index**: Ranging from 1-100.
+  - **Status Badge**: Clear indicators ranging from Clean (green), Scanning (yellow),
+    to High compromised / Defending (red).
+
+--------------------------------------------------------------------------------
+3.2 Tactical SOC Live Logs Stream (Event Stream Terminal)
+--------------------------------------------------------------------------------
+This terminal displays flowing event telemetry mimicking a live security operations center log.
+- **Log Categorization**: Grouped by Severity level (Info, Warning, Critical) 
+  and System Layer (Network, Integrity, API Brokers).
+- **Background Simulation pacemakers**: Simulates live network requests, active 
+  port sweep attempts, and connection validations.
+- **Active Incident Block Counter**: Keeps a running record of cyber blocks 
+  executed by the automated CipherX local firewall.
+- **Interactive Controls**: Features quick button triggers to "Toggle Attack Speed"
+  (simulating live brute-force or flooding incidents to verify firewall response speeds)
+  or "Wipe Telemetry" to clear operational terminal overflow.
+
+--------------------------------------------------------------------------------
+3.3 Active Forensic Audit Inspector (Audit Suite)
+--------------------------------------------------------------------------------
+When an operator clicks the primary "Inspect & Test" or "Audit" button on any given asset:
+- **Sequential Evaluation Workflow**: The system triggers real-time, sequential background 
+  scanners querying custom endpoint proxies.
+- **Integrated Vulnerability Grading**: Combines real database outputs from domain registries, 
+  historical catalogs, and threat models.
+- **Sub-Component Metrics Display**: Renders interactive, precise risk dials with beautiful, High-
+  contrast CSS animations reflecting the security vulnerability index.
+- **Vulnerability Breakdown Cards**: Highlights risk points (such as "Insecure SSL ciphers", 
+  "Insecure administrative panel visibility", or "Exposed corporate registry logins").
+
+--------------------------------------------------------------------------------
+3.4 CipherX Security AI Incident Adviser (Adviser Chat)
+--------------------------------------------------------------------------------
+A dedicated chat module anchored to standard incident mitigation schemas, providing direct
+connectivity to Google Gemini.
+- **Operator Context Injection**: The chat client automatically feeds the last selected 
+  asset type, active vulnerability profile, domain attributes, and operator profile 
+  configuration into the system instructions.
+- **Role Selection Core**: Operators can toggle advisor profiles to receive highly localized response guides:
+  - **System Operator (Default)**: Technical diagnostic commands, iptables, and port rules.
+  - **Chief SOC Adviser**: High-level mitigation plans, ISO compliance maps, and access policies.
+  - **Legal Intelligence Specialist**: GDPR compliance guidelines, data privacy rules, and incident reporting forms.
+- **Fallback Mitigation Protocol**: If external API keys are unavailable, the helper gracefully 
+  switches to a locally stored offline intelligence matrix, ensuring continuous operational utility.
+
+--------------------------------------------------------------------------------
+3.5 Web Audio Synthesizer (Audio Feedback Engine)
+--------------------------------------------------------------------------------
+To increase spatial feedback and alert awareness, CipherX incorporates a standard Web Audio API
+sound engine:
+- **Dynamic Wave Oscillators**: Standard code-generated sine and square waves eliminate the need 
+  for loading bulky, laggy static audio files.
+- **Event-Driven Chimes**: Generates unique audio responses corresponding to specific events:
+  - **Logon success**: A pleasant multi-harmonic chord.
+  - **Add/Inspect/Validate action**: A sharp high-frequency chirp confirming state transitions.
+  - **Critical Alert block**: A heavier warning chime calling attention to simulated mitigations.
+- **Mute Controls**: Easily toggle sound effects on/off straight from the dashboard headers.
+
+================================================================================
+4. ADVANCED MANUAL SECURITY SCAN TOOLKITS
+================================================================================
+Located under the secondary "🔍 Manual Security Scan Toolkit" tab, the platform 
+hosts standalone tools to conduct instant on-demand audits independent of the main fleet monitor assets:
+
+--------------------------------------------------------------------------------
+4.1 Email Vulnerability & Breach Inspector (Manual Email Lookups)
+--------------------------------------------------------------------------------
+This sub-toolkit allows manual, ad-hoc execution of email accounts against credentials leakage indices:
+- **Target Analysis Parameters**: Safely validates email formatting constraints.
+- **Vulnerability Breakdown metrics**: Calculates credential exposure levels and security indexes in real-time.
+- **Raw Exposure Repositories**: Emits exact breached catalog references (e.g. Adobe, Canva, LinkedIn, Myspace dumps etc).
+- **Incident Mitigation Feedbacks**: Outlines concrete action cards such as immediate master password resets, 
+  and configuring hardware key MFA tokens.
+
+--------------------------------------------------------------------------------
+4.2 Advanced Network Port & Latency Monitor (Manual Network Inspector)
+--------------------------------------------------------------------------------
+A forensic network auditing console used to map manual target IPs, subnets or domains:
+- **Dynamic Connection Pings**: Evaluates routing latency thresholds dynamically, rendering exact milliseconds metric stats.
+- **Security Port Scanner Grid**: Evaluates open/closed statuses for key remote gateways:
+  - Port 22 (SSH)
+  - Port 80 (HTTP)
+  - Port 443 (HTTPS)
+  - Port 3389 (RDP)
+- **Vulnerability Indices**: Calculates network risk vectors. If diagnostic ports like RDP (3389) are active, 
+  the tool flags a high-priority advisory to block incoming brute-force streams.
+
+================================================================================
+5. LIVE THREAT FEED & UNDERGROUND DARK WEB INTELLIGENCE MODULES
+================================================================================
+Located under the third "📰 Live Threat Feed & News" tab is a dynamic security intel dispatch room:
+
+--------------------------------------------------------------------------------
+5.1 Global Security Outbreaks Feed
+--------------------------------------------------------------------------------
+Displays high-priority active attack notifications reported across standard vulnerability repositories in real-time:
+- **Dynamic Risk Leveling**: Tags vulnerabilities as CRITICAL/HIGH Impact.
+- **Attack Vector Gateways**: Details specific intrusion channels (e.g., VGA Emulation CVEs, Format String variables, in-the-wild OAuth tokens).
+- **Containment Recommendations**: Outlines direct manual fix guides before patches roll out.
+
+--------------------------------------------------------------------------------
+5.2 Onion Forums & Underground Listings Dump Scanner
+--------------------------------------------------------------------------------
+Simulates deep underground data-broker chat intercept lists from active onion domains (such as BreachForums, Exploit.in, Dread, XSS.is):
+- **Threat Actor Profiling**: Matches leaks with underground hacker handles (e.g. GigaLeak_Broker, NetRunner_APT).
+- **Database Dump Metadata**: Outlines record volume counts, dates, and category classifications.
+- **Onion Plaintext Samples**: Displays high-risk cryptographic and plain-text configuration blocks safely sandboxed.
+
+--------------------------------------------------------------------------------
+5.3 Automated Playbook Generator (Remediation Scripts Engine)
+--------------------------------------------------------------------------------
+Allows SOC operators to instantly re-compile defensive script blueprints:
+- **Remediation Script outputs**: Selecting an active outbreak threat lets operators click "Generate Automated Containment Playbook" to receive instant containment code (such as RDP blocking iptables, Docker patch commands, and file permission locks).
+
+================================================================================
+6. BACKEND INFRASTRUCTURE & EXPRESS REST ENDPOINTS
+================================================================================
+The server logic is hosted under a Node.js Express framework (`server.ts`) built 
+to run inside sandboxed secure containers. It isolates all secret keys from browser 
+DevTools, serving requests internally:
+
+--------------------------------------------------------------------------------
+6.1 Core Server Integration Details
+--------------------------------------------------------------------------------
+- **Framework Type**: Express with ES Module runtime (compiled using esbuild into
+  Single Bundled CommonJS format for performance).
+- **Network Ingress**: Listens exclusively on local port `3050` (or `3000` under reverse proxy).
+- **Runtime Compilation Script**: Bundled using `--packages=external` constraints to prevent 
+  bloating runtime files while solving relative path issues.
+
+--------------------------------------------------------------------------------
+6.2 API Endpoint Schema Definitions
+--------------------------------------------------------------------------------
+
+1. `GET /api/health`
+   - Purpose: Performs system connection verification.
+   - Response: `{ status: "ok", service: "CipherX Cyber Intelligence Broker" }`
+
+2. `GET /api/threat-intelligence`
+   - Purpose: Supplies standard feed metrics.
+   - Response: Retrieves active arrays of historical vulnerability indicators.
+
+3. `POST /api/search-breach`
+   - Purpose: Scans targets on Leak-Lookup register.
+   - Arguments: `{ query: string, role: string }`
+   - Processing logic: 
+     - Searches local database records.
+     - Calls external third-party credential brokers.
+     - Interjects Gemini AI model to format, analyze, and build custom risk assessment vectors.
+
+4. `POST /api/search-phone`
+   - Purpose: Examines mobile numbers for SIM-Swap, SMS hijack, and MFA weaknesses.
+   - Arguments: `{ phone: string }`
+   - Processing logic: Analyzes numbers through custom regular expression sanitizers 
+     and outputs Gemini-enhanced assessments.
+
+5. `POST /api/chat`
+   - Purpose: Main interaction endpoint for the Incident Adviser.
+   - Arguments: `{ messages: Message[], currentRole: string, activeBreachContext: object }`
+   - Processing logic: Incorporates role-based system prompts and returns continuous stream guidance.
+
+6. `POST /api/predict-exposure`
+   - Purpose: Renders predictions based on historic exposures.
+   - Arguments: `{ itemType: string, targetValue: string }`
+
+7. `POST /api/monitor-site`
+   - Purpose: Resolves real-time status and measures SSL, DNS records of a target platform.
+   - Arguments: `{ url: string }`
+   - Integrations: Uses VirusTotal domain query APIs.
+
+================================================================================
+7. COMPREHENSIVE THREAT INTELLIGENCE & API REGISTER INTEGRATIONS
+================================================================================
+CipherX handles credential and API integration safely:
+
+--------------------------------------------------------------------------------
+7.1 Google Gemini Pro SDK Orchestration
+--------------------------------------------------------------------------------
+The backend integrates the `@google/genai` TypeScript SDK:
+- **Initialization Guidelines**: Uses secure lazy-initialization logic:
+  ```ts
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) { ... fallbackMode() ... }
+  const aiClient = new GoogleGenAI({ apiKey: key });
+  ```
+- **Operational Model**: Configured to query `gemini-2.5-flash` for lighting-fast 
+  response loops and structured JSON objects, ensuring data renders with zero latency.
+- **Security Guardrails**: Enforces role instructions to keep response formats professional 
+  with clean Markdown representation.
+
+--------------------------------------------------------------------------------
+7.2 Leak-Lookup API Registry Integrations
+--------------------------------------------------------------------------------
+The application utilizes LEAK_LOOKUP_API_KEY parameters:
+- **Lookup Type**: Focuses on parsing target domains or corporate accounts.
+- **Security Check**: Queries millions of leaked public databases and returns risk statuses.
+
+--------------------------------------------------------------------------------
+7.3 VirusTotal Dynamic Domain Guard
+--------------------------------------------------------------------------------
+Used to inspect URL safety parameters:
+- **Integration Layer**: Fetches threat ratings and malicious detection engines direct.
+- **Display Layer**: Renders findings under the Active Forensic Inspector.
+
+================================================================================
+8. STEP-BY-STEP WORKSPACE OPERATIONAL INSTRUCTIONS
+================================================================================
+Follow this sequence to operate the console:
+
+--------------------------------------------------------------------------------
+8.1 Initial Operator Enrollment & Registration
+--------------------------------------------------------------------------------
+1. When opening CipherX, the Operator is prompted with a Secure Logon Envelope.
+2. If this is your first session, click the "Establish New Operator Registry profile"
+   button at the base of the card.
+3. Enter your Username, Administrative Email, and choose a Password.
+4. Click "Register Core Operator". The console will initialize a personalized workspace.
+
+--------------------------------------------------------------------------------
+8.2 Managing Custom Digital Custody Assets in Fleet
+--------------------------------------------------------------------------------
+1. Under the "Continuous Fleet Console" tab, scroll to "Monitored Fleet Asset Deck".
+2. Locate the "Register New Guard Target" form.
+3. Choose the Asset Custody Type (e.g. Website, Network IP, Email, Phone).
+4. Assign a friendly Name and enter the Domain/IP/Value (e.g., `github.com` or `192.168.1.1`).
+5. Click "Deploy Monitored Target". Your asset instantly resolves, triggers a Web 
+   Audio confirmation click, and is permanently saved under your personal profile list.
+
+--------------------------------------------------------------------------------
+8.3 Executing Manual Scanning and Port Testing
+--------------------------------------------------------------------------------
+1. Toggle the top-level tab to "🔍 Manual Security Scan Toolkit".
+2. In the "Email Breaches Toolkit" module, type any email database target to query and scan credential indexes instantly.
+3. In the "Manual Network Audit" module, type an IP address (e.g. `127.0.0.1` or `8.8.8.8`) and execute the port probe.
+4. Review calculated latency parameters and secure guidelines instantly.
+
+--------------------------------------------------------------------------------
+8.4 Monitoring Global Attack Outbreaks and Dark Web Intercepts
+--------------------------------------------------------------------------------
+1. Toggle the top-level tab to "📰 Live Threat Feed & News".
+2. Inspect the sub-tabs: select "Global Outbreaks & News" for active public vulnerability reports, or "Dark Web Listings" to scan intercepted illicit domain boards.
+3. Click any specific list item to load its exhaustive sub-details dossier in the right column.
+4. For live outbreaks, click the terminal icon representing "Generate Automated Containment Playbook" to receive copyable shell script actions.
+
+--------------------------------------------------------------------------------
+8.5 Engaging the Adaptive Security Advisor Chat
+--------------------------------------------------------------------------------
+1. Choose an asset and run an audit scan (or simply expand the Adviser Panel).
+2. Look at the "CipherX Threat Advisor" column. It has automatically synchronized itself 
+   with your chosen target.
+3. Select an expert profile from the drop-down menu (System Operator, Chief SOC Advisor, 
+   Legal Intelligence Specialist) based on the context of your inquiry.
+4. Enter your question in the text field and send it. Real-time remedial guides will build 
+   accordingly.
+
+================================================================================
+9. CONCLUDING DEPLOYMENT VERIFICATION
+================================================================================
+The applet build structure and dependencies are completely validated. 
+- **Dev and Build scripts** are set to ensure proper deployment behavior.
+- **Port Ingress limits** are set to compile smoothly on server launch.
+- All code constructs, modules, and visual representations are optimized for real-use deployment.
+
+This concludes the CipherX Cyber Force Operator dossier. System logs are now 
+synced to local system directories. Keep your API key definitions secure.
+================================================================================

@@ -1,0 +1,6 @@
+{
+  "name": "SentinelX",
+  "description": "CipherX - AI-Powered Cyber Intelligence & Real-Time Data Breach Alert Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
